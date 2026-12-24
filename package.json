@@ -1,0 +1,18 @@
+{
+  "name": "day-or-month",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "^2.0.1-r.2",
+    "@electric-sql/pglite": "^0.6.4",
+    "chrono-node": "^2.10.3",
+    "date-fns": "^4.4.0",
+    "dayjs": "^1.11.23",
+    "luxon": "^3.7.2",
+    "moment": "^2.31.0"
+  }
+}

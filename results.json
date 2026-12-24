@@ -1,0 +1,473 @@
+{
+  "guessed": {
+    "dateutil parse": {
+      "year": {
+        "british": {
+          "right": 233,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "dateparser parse": {
+      "year": {
+        "british": {
+          "right": 233,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "pandas to_datetime": {
+      "year": {
+        "british": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 365
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "pandas to_datetime, errors='coerce'": {
+      "year": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "pandas to_datetime, format='mixed'": {
+      "year": {
+        "british": {
+          "right": 233,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "polars str.to_date": {
+      "year": {
+        "british": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 365
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        }
+      }
+    },
+    ".NET DateTime.Parse, en-US": {
+      "year": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    ".NET DateTime.Parse, en-GB": {
+      "year": {
+        "british": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        }
+      }
+    },
+    "JavaScript new Date": {
+      "year": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "dayjs": {
+      "year": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "moment": {
+      "year": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "chrono-node": {
+      "year": {
+        "british": {
+          "right": 233,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "chrono-node, en.GB": {
+      "year": {
+        "british": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 233,
+          "wrong": 132,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        }
+      }
+    },
+    "date-fns parseISO": {
+      "year": {
+        "british": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 365
+        },
+        "american": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 365
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 144
+        },
+        "american": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 144
+        }
+      }
+    },
+    "luxon fromISO": {
+      "year": {
+        "british": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 365
+        },
+        "american": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 365
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 144
+        },
+        "american": {
+          "right": 0,
+          "wrong": 0,
+          "refused": 144
+        }
+      }
+    },
+    "PostgreSQL ::date": {
+      "year": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 221
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        },
+        "american": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        }
+      }
+    },
+    "DuckDB read_csv": {
+      "year": {
+        "british": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 365,
+          "wrong": 0,
+          "refused": 0
+        }
+      },
+      "days 1 to 12": {
+        "british": {
+          "right": 144,
+          "wrong": 0,
+          "refused": 0
+        },
+        "american": {
+          "right": 12,
+          "wrong": 132,
+          "refused": 0
+        }
+      }
+    }
+  },
+  "told day first, given American dates": {
+    "dayjs(text, 'DD/MM/YYYY')": {
+      "right": 12,
+      "wrong": 353,
+      "refused": 0
+    },
+    "dayjs(text, 'DD/MM/YYYY', true)": {
+      "right": 12,
+      "wrong": 132,
+      "refused": 221
+    },
+    "moment(text, 'DD/MM/YYYY')": {
+      "right": 12,
+      "wrong": 132,
+      "refused": 221
+    },
+    "luxon fromFormat(text, 'dd/MM/yyyy')": {
+      "right": 12,
+      "wrong": 132,
+      "refused": 221
+    },
+    "date-fns parse(text, 'dd/MM/yyyy')": {
+      "right": 12,
+      "wrong": 132,
+      "refused": 221
+    }
+  }
+}
