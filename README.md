@@ -28,7 +28,7 @@ How the three that read a column decide:
 
 - **pandas** takes the format from the first date, and refuses the column when a later one doesn't fit. Here the first date is 1 January, so the British file fails on its 13th line.
 - **polars** reads the day first, and refuses the column when that doesn't fit.
-- **DuckDB** looks at the start of the file. When the date that settles it comes later, it leaves the column as text or stops with an error.
+- **DuckDB** looks at the start of the file. In a file of 30,001 dates where only the last one settled it, it stopped with an error for the American file and read the British one right.
 
 A file with only days up to 12 settles nothing. Then DuckDB and polars get 132 of 144 American dates wrong, and pandas 132 of 144 British ones, without an error.
 
